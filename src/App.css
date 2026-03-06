@@ -1,0 +1,9 @@
+@font-face {
+  font-family: 'Ancizar Sans';
+  src: url('./assets/fonts/Ancizar_Sans/AncizarSans-VariableFont_wght.ttf')
+    format('truetype');
+}
+
+body {
+  font-family: 'Ancizar Sans';
+}
